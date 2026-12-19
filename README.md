@@ -37,3 +37,4 @@
 - [Issue Templates](https://github.com/dtc245180013-droid/tms-requirements/issues/new/choose)
 - [Traceability Matrix](docs/Traceability_Matrix.md)
 - [Danh sách Issues mẫu (CS-5.2)](docs/Issues_Seed_TMS.md)
+- [Bài làm Chương 5 (từ trang 13 — chỉ GitHub)](docs/BAI_LAM_CHUONG_5_GITHUB.md)
