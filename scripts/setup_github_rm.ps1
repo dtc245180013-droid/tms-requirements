@@ -1,4 +1,4 @@
-﻿# Script tự động tạo Labels và Milestones trên GitHub bằng GitHub CLI (gh)
+# Script tự động tạo Labels và Milestones trên GitHub bằng GitHub CLI (gh)
 # Yêu cầu: Cài GitHub CLI (winget install GitHub.cli) và chạy `gh auth login`
 
 param(

@@ -33,7 +33,7 @@
 - Mỗi PR (Pull Request) phải mention ít nhất 1 issue (ví dụ: `Closes #12`).
 
 ### Liên kết nhanh
-- [Kanban Board](https://github.com/OWNER/tms-requirements/projects/1)
-- [Issue Templates](https://github.com/OWNER/tms-requirements/issues/new/choose)
+- [Kanban Board](https://github.com/dtc245180013-droid/tms-requirements/projects/1)
+- [Issue Templates](https://github.com/dtc245180013-droid/tms-requirements/issues/new/choose)
 - [Traceability Matrix](docs/Traceability_Matrix.md)
 - [Danh sách Issues mẫu (CS-5.2)](docs/Issues_Seed_TMS.md)
