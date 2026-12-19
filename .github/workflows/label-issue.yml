@@ -1,0 +1,25 @@
+name: Auto-label new issues
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    # Bỏ qua nếu issue đã có label 'bug' (vì bug cần fix ngay, không cần phân tích)
+    if: "!contains(github.event.issue.labels.*.name, 'bug')"
+    steps:
+      - name: Add needs-analysis label
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              labels: ['needs-analysis']
+            });
